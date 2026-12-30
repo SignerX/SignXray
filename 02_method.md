@@ -1,6 +1,6 @@
 ﻿## Method
 
-We summarize the core architecture and training workflow for SignX below.
+We summarize the core architecture and training workflow for SignXray below.
 
 <style>
 .signx-carousel {
