@@ -5,6 +5,7 @@
 }
 
 body {
+    padding-top: 50px;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     line-height: 1.6;
     color: #202122;
@@ -142,7 +143,7 @@ body {
 
 .container {
     max-width: 1000px;
-    margin: 50px auto 0;
+    margin: 0 auto;
     padding: 40px 20px;
     transition: margin-left 0.6s ease;
 }
@@ -504,4 +505,48 @@ footer a:hover {
     font-weight: bold;
     display: block;
     text-align: center;
+}
+
+.announcement-banner {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 10px 64px;
+    box-sizing: border-box;
+    background: #fff6ed;
+    border-bottom: 1px solid #f2dcc7;
+    color: #34302c;
+    text-align: center;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.announcement-banner[hidden] { display: none; }
+.announcement-banner p { margin: 0; }
+
+.announcement-close {
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: #65564c;
+    font-size: 25px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.announcement-close:hover { background: #f5e5d5; }
+.announcement-close:focus-visible { outline: 2px solid #a54222; outline-offset: 2px; }
+
+@media (max-width: 600px) {
+    .announcement-banner { padding: 10px 48px 10px 16px; }
+    .announcement-close { right: 6px; }
 }
