@@ -160,26 +160,31 @@ We summarize the core architecture and training workflow for SignXray below.
 }
 </style>
 
-### Architecture+Training Flow
+### Architecture and training
 
 <div class="signx-carousel" data-carousel>
   <button class="signx-carousel-arrow signx-carousel-left" type="button" aria-label="Scroll left"><i class="fa fa-chevron-left"></i></button>
   <div class="signx-carousel-track">
     <figure class="signx-carousel-slide">
       <button class="signx-zoom" type="button" aria-label="Zoom image"><i class="fa fa-search-plus"></i></button>
-      <img src="static/paper_part/fig2.png" alt="Figure 2: Compact pose-rich latent space overview">
-      <figcaption class="signx-carousel-caption">Figure 2. Compact pose-rich latent space overview.</figcaption>
+      <img src="static/paper_part/fig1.png" alt="Figure 1: Face, hand and body priors">
+      <figcaption class="signx-carousel-caption">Figure 1. Face, hand and body priors.</figcaption>
     </figure>
     <figure class="signx-carousel-slide">
       <button class="signx-zoom" type="button" aria-label="Zoom image"><i class="fa fa-search-plus"></i></button>
-      <img src="static/paper_part/fig3.png" alt="Figure 3: Continuous recognition in the latent space">
-      <figcaption class="signx-carousel-caption">Figure 3. Continuous recognition in the latent space.</figcaption>
+      <img src="static/paper_part/fig2.png" alt="Figure 2: Learning the SignXray multi-prior encoder">
+      <figcaption class="signx-carousel-caption">Figure 2. Learning the SignXray multi-prior encoder.</figcaption>
+    </figure>
+    <figure class="signx-carousel-slide">
+      <button class="signx-zoom" type="button" aria-label="Zoom image"><i class="fa fa-search-plus"></i></button>
+      <img src="static/paper_part/fig7.png" alt="Figure 7: Adapting the encoder for downstream sign understanding">
+      <figcaption class="signx-carousel-caption">Figure 7. Adapting the encoder for downstream sign understanding.</figcaption>
     </figure>
   </div>
   <button class="signx-carousel-arrow signx-carousel-right" type="button" aria-label="Scroll right"><i class="fa fa-chevron-right"></i></button>
 </div>
 
-### Algorithm+Configuration
+### Algorithms and configuration
 
 <div class="signx-carousel" data-carousel>
   <button class="signx-carousel-arrow signx-carousel-left" type="button" aria-label="Scroll left"><i class="fa fa-chevron-left"></i></button>
@@ -201,8 +206,8 @@ We summarize the core architecture and training workflow for SignXray below.
     </figure>
     <figure class="signx-carousel-slide">
       <button class="signx-zoom" type="button" aria-label="Zoom image"><i class="fa fa-search-plus"></i></button>
-      <img src="static/paper_part/table6.png" alt="Table 6: Training configurations and hyperparameters">
-      <figcaption class="signx-carousel-caption">Table 6. Training configurations and hyperparameters.</figcaption>
+      <img src="static/paper_part/table7.png" alt="Table 7: Training configurations and hyperparameters">
+      <figcaption class="signx-carousel-caption">Table 7. Training configurations and hyperparameters.</figcaption>
     </figure>
   </div>
   <button class="signx-carousel-arrow signx-carousel-right" type="button" aria-label="Scroll right"><i class="fa fa-chevron-right"></i></button>

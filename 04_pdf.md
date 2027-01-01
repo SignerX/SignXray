@@ -1,7 +1,7 @@
 ## Paper Overview
 
 <div style="margin: 12px 0;">
-  <img src="static/paper_part/pdf_overview.png" alt="Paper overview pages (1-9, 14-22)" style="width: 100%; height: auto; border-radius: 8px; background: #000;">
+  <a href="static/paper_part/pdf_overview.png?v=31p-tight" target="_blank" rel="noopener"><img src="static/paper_part/pdf_overview.png?v=31p-tight" alt="SignXray paper overview, main text (pages 1-9) and appendix (pages 19-31). Open full size." style="display: block; width: 100%; height: auto; border-radius: 8px; cursor: zoom-in;"></a>
 </div>
 
 ## BibTex
@@ -19,15 +19,15 @@
 }
 
 
-%SignX
-@misc{fang2026signxcontinuoussignrecognition,
-      title={SignX: Continuous Sign Recognition in Compact Pose-Rich Latent Space}, 
+%SignXray
+@misc{fang2026signxrayplugandplaysignencoding,
+      title={SignXray: Plug-and-Play Sign Encoding in a Face-Hand-Body Multi-Prior Space},
       author={Sen Fang and Yalin Feng and Chunyu Sui and Hongbin Zhong and Yanxin Zhang and Hongwei Yi and Hezhen Hu and Dimitris N. Metaxas},
       year={2026},
       eprint={2504.16315},
       archivePrefix={arXiv},
       primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2504.16315}, 
+      url={https://arxiv.org/abs/2504.16315},
 }
 
 
